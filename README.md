@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjan-chirde-1bb103259/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chirdeniranjan31@gmail.com)
-[![Research](https://img.shields.io/badge/CRC_Press_2026-Published_Chapter-2ea44f?style=for-the-badge)](https://github.com/niranjan310504)
+[![Research](https://img.shields.io/badge/CRC_Press_2026-Published_Chapter-2ea44f?style=for-the-badge)](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003667360-20/integrating-nlp-ehr-next-generation-mental-health-analytics-vanita-kshirsagar-shivani-patil-niranjan-chirde-anupam-bonkra-goh-khang-wen-imran-basheti)
 
 </div>
 
