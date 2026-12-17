@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 # Hi, I'm Niranjan Chirde 👋
 ### AI Engineer • Agentic Workflows • Data & NLP Systems
 
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/niranjan-chirde-1bb103259/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niranjan-chirde-1bb103259/))
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chirdeniranjan31@gmail.com)
 [![Research](https://img.shields.io/badge/CRC_Press_2026-Published_Chapter-2ea44f?style=for-the-badge)](https://github.com/niranjan310504)
 
